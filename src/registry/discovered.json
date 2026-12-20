@@ -1,33 +1,13 @@
 [
   {
-    "name": "Wolt - Hebrew",
-    "ats": "greenhouse",
-    "slug": "woltisrael"
-  },
-  {
     "name": "Cato Networks",
     "ats": "greenhouse",
     "slug": "catonetworks"
   },
   {
-    "name": "Astera Labs",
-    "ats": "greenhouse",
-    "slug": "asteralabs"
-  },
-  {
     "name": "Nebius",
     "ats": "greenhouse",
     "slug": "nebius"
-  },
-  {
-    "name": "Jobgether",
-    "ats": "lever",
-    "slug": "jobgether"
-  },
-  {
-    "name": "Wiz, Inc.",
-    "ats": "greenhouse",
-    "slug": "wizinc"
   },
   {
     "name": "D Fendsolutions",
@@ -40,29 +20,14 @@
     "slug": "parallelwireless"
   },
   {
-    "name": "AppsFlyer",
+    "name": "Riskified",
     "ats": "greenhouse",
-    "slug": "appsflyer"
+    "slug": "riskified"
   },
   {
-    "name": "Payoneer",
-    "ats": "greenhouse",
-    "slug": "payoneer"
-  },
-  {
-    "name": "SentinelOne",
-    "ats": "greenhouse",
-    "slug": "sentinellabs"
-  },
-  {
-    "name": "Similarweb",
-    "ats": "greenhouse",
-    "slug": "similarweb"
-  },
-  {
-    "name": "Connecteam",
-    "ats": "greenhouse",
-    "slug": "connecteam"
+    "name": "Jobgether",
+    "ats": "lever",
+    "slug": "jobgether"
   },
   {
     "name": "NICE",
@@ -70,14 +35,19 @@
     "slug": "nice"
   },
   {
-    "name": "Pagaya Israel",
+    "name": "SentinelOne",
     "ats": "greenhouse",
-    "slug": "pagayais"
+    "slug": "sentinellabs"
   },
   {
-    "name": "Wolt - English",
+    "name": "Navan",
     "ats": "greenhouse",
-    "slug": "wolt"
+    "slug": "tripactions"
+  },
+  {
+    "name": "Transmit Security",
+    "ats": "greenhouse",
+    "slug": "transmitsecurity"
   },
   {
     "name": "Walkme",
@@ -85,19 +55,14 @@
     "slug": "walkme"
   },
   {
-    "name": "MyHeritage",
-    "ats": "greenhouse",
-    "slug": "myheritage"
-  },
-  {
     "name": "Eleos Health",
     "ats": "greenhouse",
     "slug": "eleoshealth"
   },
   {
-    "name": "Gong.io",
+    "name": "ERGO NEXT Insurance",
     "ats": "greenhouse",
-    "slug": "gongio"
+    "slug": "nextinsurance66"
   },
   {
     "name": "Cloudinary",
@@ -110,34 +75,29 @@
     "slug": "tsmg"
   },
   {
-    "name": "Databricks",
+    "name": "Fireblocks",
     "ats": "greenhouse",
-    "slug": "databricks"
+    "slug": "fireblocks"
   },
   {
-    "name": "ERGO NEXT Insurance",
+    "name": "MyHeritage",
     "ats": "greenhouse",
-    "slug": "nextinsurance66"
+    "slug": "myheritage"
   },
   {
-    "name": "Placer.ai",
+    "name": "Tipalti",
     "ats": "greenhouse",
-    "slug": "placerlabs"
+    "slug": "tipaltisolutions"
   },
   {
-    "name": "Taboola",
+    "name": "Unconventional, Inc.",
     "ats": "greenhouse",
-    "slug": "taboola"
+    "slug": "unconventionalinc"
   },
   {
-    "name": "Tenable, Inc.",
+    "name": "Unframe",
     "ats": "greenhouse",
-    "slug": "tenableinc"
-  },
-  {
-    "name": "Yotpo",
-    "ats": "greenhouse",
-    "slug": "yotpo"
+    "slug": "unframe"
   },
   {
     "name": "Veeva",
@@ -145,34 +105,14 @@
     "slug": "veeva"
   },
   {
-    "name": "Apiiro",
+    "name": "Forter",
     "ats": "greenhouse",
-    "slug": "apiiro"
+    "slug": "forter"
   },
   {
-    "name": "Axonius",
+    "name": "Venn",
     "ats": "greenhouse",
-    "slug": "axonius"
-  },
-  {
-    "name": "BigID",
-    "ats": "greenhouse",
-    "slug": "bigid"
-  },
-  {
-    "name": "Cylus Cybersecurity",
-    "ats": "greenhouse",
-    "slug": "cyluscybersecurity"
-  },
-  {
-    "name": "Datarails",
-    "ats": "greenhouse",
-    "slug": "datarails"
-  },
-  {
-    "name": "DRW",
-    "ats": "greenhouse",
-    "slug": "drweng"
+    "slug": "venncity"
   },
   {
     "name": "Elastic",
@@ -180,9 +120,9 @@
     "slug": "elastic"
   },
   {
-    "name": "WorldQuant",
+    "name": "Figma",
     "ats": "greenhouse",
-    "slug": "worldquant"
+    "slug": "figma"
   },
   {
     "name": "Houzz",
@@ -195,74 +135,44 @@
     "slug": "aligned"
   },
   {
-    "name": "ASM",
-    "ats": "greenhouse",
-    "slug": "asm"
-  },
-  {
-    "name": "Datadog",
-    "ats": "greenhouse",
-    "slug": "datadog"
-  },
-  {
-    "name": "DoiT",
-    "ats": "greenhouse",
-    "slug": "doitintl"
-  },
-  {
-    "name": "Hello Heart",
-    "ats": "greenhouse",
-    "slug": "helloheart"
-  },
-  {
     "name": "OPSWAT",
     "ats": "greenhouse",
     "slug": "opswat"
   },
   {
-    "name": "Orca Security",
+    "name": "SafeBreach",
     "ats": "greenhouse",
-    "slug": "orcasecurity"
+    "slug": "safebreach"
   },
   {
-    "name": "Ping Identity",
+    "name": "Salt Security",
     "ats": "greenhouse",
-    "slug": "pingidentity"
+    "slug": "saltsecurity"
   },
   {
-    "name": "Soho House & Co.",
+    "name": "Token Security",
     "ats": "greenhouse",
-    "slug": "sohohouseco"
+    "slug": "tokensecurity"
   },
   {
-    "name": "Sweet Security",
+    "name": "Torq",
     "ats": "greenhouse",
-    "slug": "sweetsecurity"
+    "slug": "torq"
   },
   {
-    "name": "Airslate",
+    "name": "Triple Whale",
+    "ats": "greenhouse",
+    "slug": "triplewhale"
+  },
+  {
+    "name": "Lendbuzz",
     "ats": "lever",
-    "slug": "airslate"
+    "slug": "lendbuzz"
   },
   {
-    "name": "Controlup",
-    "ats": "lever",
-    "slug": "controlup"
-  },
-  {
-    "name": "AutoDS",
+    "name": "First Connect Insurance",
     "ats": "greenhouse",
-    "slug": "autods"
-  },
-  {
-    "name": "Cymulate",
-    "ats": "greenhouse",
-    "slug": "cymulate"
-  },
-  {
-    "name": "Electreon",
-    "ats": "greenhouse",
-    "slug": "electreon"
+    "slug": "firstconnectinsurance"
   },
   {
     "name": "Nas Company",
@@ -270,13 +180,23 @@
     "slug": "nascompany"
   },
   {
-    "name": "Optimove",
-    "ats": "greenhouse",
-    "slug": "optimove"
+    "name": "Logz",
+    "ats": "lever",
+    "slug": "logz"
   },
   {
     "name": "Tonkean",
     "ats": "lever",
     "slug": "tonkean"
+  },
+  {
+    "name": "Electreon",
+    "ats": "greenhouse",
+    "slug": "electreon"
+  },
+  {
+    "name": "Optimove",
+    "ats": "greenhouse",
+    "slug": "optimove"
   }
 ]
